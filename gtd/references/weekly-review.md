@@ -86,8 +86,9 @@ Goal: Ensure every active list reflects reality right now.
 - For each project, verify:
   1. **Still active?** -> Mark **Complete** (archive Project Support if desired), **Demote** to Someday/Maybe, or **Drop** if no longer committed.
   2. **Has momentum?** -> Enforce the core GTD invariant: **every active project MUST have at least one current, physical Next Action OR an active Waiting For item.**
-  3. **Feeling fuzzy or stuck?** -> Inspect Project Support material and offer a quick 2-minute **Natural Planning Model** pass (Outcome -> Brainstorm -> Next Action).
-- Also check whether any standalone Next Actions actually hide an untracked multi-step Project.
+  3. **Right-sized scope?** -> Split any overscoped umbrella entry (a broad theme, repo, or ongoing workstream bundling multiple independent deliverables) into discrete, finishable Projects so stalled sub-deliverables cannot hide behind sibling progress.
+  4. **Feeling fuzzy or stuck?** -> Inspect Project Support material and offer a quick 2-minute **Natural Planning Model** pass (Outcome -> Brainstorm -> Next Action).
+- Also check whether any standalone Next Actions (especially ones recently started) hide untracked multi-step follow-up work and should be promoted into discrete Projects.
 
 ### 9. Review Relevant Checklists & Tickler
 - Process any due **Tickler / deferred items** whose trigger date arrived (route into Next Actions, Projects, Calendar, or re-defer/drop).

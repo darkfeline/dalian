@@ -59,11 +59,13 @@ Every Next Action must start with a concrete action verb describing the **very n
 | `Read 40-page RFC` | Better framed with context/scope or Read/Review | `@read-review: Read sections 1–3 of RFC-42 and note questions` |
 
 ### Projects List vs. Project Support vs. Areas of Focus
-- **Project (Horizon 1)**: Any desired result requiring **more than one action step** that can be completed within ~1 year and has a clear **definition of "done"** (e.g., *"Q2 budget approved"*, *"Home NAS backup automated"*).
+- **Project (Horizon 1)**: Any discrete desired result requiring **more than one action step** that can be completed within ~1 year and has a clear **definition of "done"** (e.g., *"Q2 budget approved"*, *"Home NAS backup automated"*, *"Auto-linking added to task inspector"*).
   - Keep ONLY the project title/outcome on the Projects List — do not dump all 15 future steps onto Next Actions.
   - Every active project MUST have at least one current **Next Action** or **Waiting For** item.
-- **Project Support Material**: Notes, drafts, research, future-step outlines, links, and attachments belonging to an active project. Keep separate from Next Actions so action lists stay crisp and scannable, but link directly from the project entry.
-- **Areas of Focus (Horizon 2)**: Ongoing roles or standards to maintain indefinitely with no finish line (e.g., *Health*, *Finances*, *Engineering Reliability*, *Parenting*). Never list an Area of Focus on the Projects List — instead, use Areas of Focus to generate concrete projects when a standard slips.
+  - **Keep project scope narrow & finishable (avoid umbrella "projects")**: A common GTD failure mode is putting broad themes, repositories, or ongoing workstreams (e.g., *"Task Manager App"*, *"Security Cleanup"*) on the Projects List instead of discrete finishable outcomes. When multiple independent deliverables sit inside one umbrella entry, progress on one masks stalling on the others during Weekly Reviews. Group projects visually under **Areas of Focus** (or optional parent initiatives) if helpful, but keep each independent >1-step deliverable as its own Project entry.
+  - **Promote actions when follow-up emerges**: Whenever you begin executing a seemingly standalone Next Action and discover follow-up work (e.g., review, rollout, verification, or dependent cleanup), immediately create a Project for that outcome so the follow-up cannot get lost.
+- **Project Support Material**: Notes, drafts, research, future-step outlines, links, and attachments belonging to an active project (or shared across related projects in a theme/repo). Keep separate from Next Actions so action lists stay crisp and scannable, but link directly from the project entry.
+- **Areas of Focus (Horizon 2)**: Ongoing roles, themes, or standards to maintain indefinitely with no finish line (e.g., *Health*, *Finances*, *Engineering Reliability*, *Parenting*). Never list an Area of Focus on the Projects List — instead, use Areas of Focus to generate discrete, finishable Projects whenever a standard slips or a new deliverable is committed.
 
 ### Calendar ("Hard Landscape")
 Reserve the calendar strictly for three things:

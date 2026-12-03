@@ -25,10 +25,10 @@ Follow these invariants across every workflow; they address the most common ways
 2. **Never Mix Capture With Clarify**:
    - Capturing must be **zero-friction and verbatim**. Do not interrogate, categorize, schedule, or execute items while the user is capturing or doing a mind sweep — friction trains the user to stop capturing.
    - If the user asks to capture before Initial Setup has been run, **capture first** (in their stated file or directly in your reply) and offer Initial Setup *afterward* rather than blocking the thought.
-3. **Enforce Concrete, Physical Next Actions**:
-   - A Next Action is the **very next visible physical step**, starting with an action verb (e.g., *"Email Alice asking for Q3 figures"*, not *"Q3 budget"* or *"Work on budget"*).
-   - Any desired outcome requiring **more than one action step** is a **Project** and belongs on the Projects List, with only its *immediate* next action on a Next Actions list (future steps stay in Project Support).
-   - Never confuse **Areas of Focus** (ongoing responsibilities like *Health* or *Finances* with no finish line) with **Projects** (finite outcomes with a definition of "done").
+3. **Enforce Concrete, Physical Next Actions & Right-Sized Projects**:
+   - A Next Action is the **very next visible physical step**, starting with an action verb (e.g., *"Email Alice asking for Q3 figures"*, not *"Q3 budget"* or *"Work on budget"* or a multi-step deliverable like *"Add feature X"*).
+   - Any desired outcome requiring **more than one action step** is a **Project** and belongs on the Projects List as its own discrete, finishable outcome, with only its *immediate* next action on a Next Actions list (future steps stay in Project Support).
+   - **Avoid overscoped umbrella "projects"**: Never confuse **Areas of Focus** or broad product/theme buckets (ongoing responsibilities like *Health*, *Finances*, or *My Task App* with no finish line) with **Projects**. Bundling independent deliverables under one broad umbrella hides stalled work during Weekly Reviews — split each finishable deliverable (e.g., *"Add auto-linking to task inspector"*) into its own Project, and promote any active Next Action into a Project as soon as you start working on it and follow-up steps emerge.
 4. **Protect the Calendar as "Hard Landscape"**:
    - Put *only* time-specific appointments, day-specific actions, and day-specific information (deadlines, travel, tickler triggers) on the calendar.
    - Never schedule aspirational or "someday this week" tasks onto the calendar — route them to context-sorted Next Actions lists so the calendar remains trusted.
