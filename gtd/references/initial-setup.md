@@ -26,7 +26,7 @@ Determine how durable configuration can persist across future sessions in this a
 
 Check which relevant tools, MCP servers, CLIs, or local paths are already available in the current environment across the five GTD domains:
 
-- **Inboxes**: email, chat/messaging, issue trackers, local inbox notes.
+- **Inboxes**: email, chat/messaging, issue trackers, active/unarchived AI agent conversations, local inbox notes.
 - **Tasks & Projects**: task manager APIs/CLIs, Obsidian/Markdown vaults, Org-mode files, plain text lists.
 - **Calendar**: work and personal calendars.
 - **Knowledge Store / Reference**: note vaults, wikis, cloud drives, local folders.
@@ -52,7 +52,7 @@ Ask concisely:
 2. **Persistence choice**: Confirm where to store the GTD System Config (detected agent memory vs. a specific workspace/knowledge-store file).
 3. **Inboxes ("IN")**:
    - Where should new **quick captures** land by default (the Primary Quick-Capture Inbox)?
-   - What other inboxes accumulate unprocessed stuff that must be cleared during the Weekly Review (email accounts, chat apps, bug/issue trackers, mobile quick notes, physical desk/in-tray)?
+   - What other inboxes accumulate unprocessed stuff that must be cleared during the Weekly Review (email accounts, chat apps, bug/issue trackers, active/unarchived AI agent conversations, mobile quick notes, physical desk/in-tray)?
 
 ### Batch 2: Tasks, Projects & Calendar
 

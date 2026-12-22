@@ -9,7 +9,7 @@ The Weekly Review is the critical habit that keeps a GTD system current and trus
 1. **Load GTD System Config**: Read all configured inboxes, task lists, Projects List, Waiting For, Someday/Maybe, Tickler, Calendar(s), Checklists, and guardrails. Note `Last Weekly Review Completed`.
 2. **Silently Inspect Accessible Digital Sources**:
    Query every `read-write` or `read-only` source so you open the review with concrete facts rather than blank prompts:
-   - **Inboxes**: Count unprocessed items in each accessible inbox.
+   - **Inboxes**: Count unprocessed items in each accessible inbox — including active/unarchived **AI agent conversations / sessions** (both interactive and proactive/automated) whose open loops, pending user decisions, or findings are not yet tracked in the task system.
    - **Projects vs. Actions Audit**:
      - Flag **stalled / orphan projects**: active projects with *zero* active Next Actions and *zero* Waiting For items.
      - Flag **stale projects**: projects with no activity/updates across multiple reviews.
@@ -42,7 +42,8 @@ Goal: Collect every loose thread and bring all inboxes to zero.
 - Offer to capture anything they read aloud straight into their Primary Inbox.
 
 ### 2. Get "IN" to Zero
-- Walk through each configured inbox (starting with the Primary Quick-Capture Inbox, then email, chat saved/unread items, issue trackers, and manual inboxes).
+- Walk through each configured inbox (starting with the Primary Quick-Capture Inbox, then active/unarchived AI agent conversations, email, chat saved/unread items, issue trackers, and manual inboxes).
+- For **AI agent conversations**, cross-check unarchived threads against existing tasks/projects to surface uncaptured follow-ups, pending approvals/decisions, or proactive alerts, route them into the system, and offer to archive completed sessions (confirm-first).
 - Process items top-to-bottom using the Clarify & Organize decision tree in [`gtd-methodology.md`](gtd-methodology.md):
   - Propose concrete routing (`Trash`, `Reference`, `Someday/Maybe`, `Tickler`, `Do <2 min`, `Waiting For`, `Calendar`, or `Project + Next Action`) in manageable batches (3–5 items at a time, or 1-by-1 for complex items).
   - Apply approved writes and clear/archive processed items.

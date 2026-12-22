@@ -23,6 +23,7 @@
   | Email | `<account(s)>` | `<access>` | `<e.g., work + personal>` |
   | Chat / Messages | `<app(s)>` | `<access>` | `<e.g., DMs, saved/starred messages>` |
   | Issue / Bug Trackers | `<tracker(s)>` | `<access>` | `<optional>` |
+  | AI Agent Sessions | `<agent CLI / API / session list>` | `<access>` | Unarchived interactive & proactive sessions with open loops |
   | Physical In-Tray | `<desk / notebook / wallet>` | `manual` | User gathers during Get Clear |
   | Other (Tabs, Voice, etc.) | `<source(s)>` | `<access>` | `<optional>` |
 
